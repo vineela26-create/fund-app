@@ -1,0 +1,209 @@
+/* ===============================
+   GLOBAL WRAPPER
+================================ */
+.signup-wrapper {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===============================
+   LEFT PANEL — IMAGE SLIDER
+================================ */
+.signup-left {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1.2s ease-in-out;
+  position: relative;
+}
+
+/* Dark overlay for readability */
+.left-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65); /* professional fintech dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  color: #ffffff;
+}
+
+.left-overlay h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: 0.4px;
+}
+
+.left-overlay p {
+  font-size: 18px;
+  max-width: 420px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* ===============================
+   RIGHT PANEL — FORM
+================================ */
+.signup-right {
+  flex: 1;
+  background: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-box {
+  width: 380px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+.signup-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2563eb;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.signup-box label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.signup-box input,
+.signup-box select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  margin-bottom: 14px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-box input:focus,
+.signup-box select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===============================
+   PRIMARY BUTTON
+================================ */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.signup-btn:hover {
+  background: #1e40af;
+}
+
+/* ===============================
+   DIVIDER
+================================ */
+.divider {
+  text-align: center;
+  margin: 18px 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ===============================
+   GOOGLE BUTTON
+================================ */
+.google-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.google-btn:hover {
+  background: #f1f5f9;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* ===============================
+   ERROR + FOOTER TEXT
+================================ */
+.error-text {
+  color: #dc2626;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .signup-wrapper {
+    flex-direction: column;
+  }
+
+  .signup-left {
+    height: 40vh;
+  }
+
+  .left-overlay h1 {
+    font-size: 32px;
+  }
+
+  .left-overlay p {
+    font-size: 15px;
+  }
+}
